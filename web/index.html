@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyDeck</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><main><header><strong>◈ StudyDeck</strong><button id="new">+ New card</button></header>
+<section class="hero"><p class="eyebrow">STUDY WORKSPACE</p><h1>Review session</h1>
+<label>Deck <select id="deck"><option value="">All decks</option></select></label></section>
+<section class="stats"><article><small>Due now</small><strong id="due">0</strong></article><article><small>Cards</small><strong id="total">0</strong></article><article><small>Reviews</small><strong id="reviews">0</strong></article></section>
+<section class="panel"><div class="card-face"><p class="eyebrow" id="side">QUESTION</p><h2 id="face">No cards due</h2></div>
+<button id="flip">Reveal answer</button><div class="grades" id="grades" hidden>
+<button data-grade="again">Again <small>1 min</small></button><button data-grade="hard">Hard</button><button data-grade="good">Good</button><button data-grade="easy">Easy</button>
+</div></section>
+<section class="panel"><h2>Card library</h2><label class="muted"><input type="checkbox" id="show-archived"> Show archived cards</label><div id="library"></div></section>
+<p id="error" role="alert"></p></main>
+<dialog id="editor"><form id="form"><h2 id="editor-title">New card</h2>
+<label>Deck<input id="deck-name" required maxlength="100" placeholder="e.g. Rust"></label>
+<label>Question<textarea id="front" required maxlength="4000" rows="3"></textarea></label>
+<label>Answer<textarea id="back" required maxlength="8000" rows="4"></textarea></label>
+<div class="actions"><button type="button" class="secondary" id="archive" hidden>Archive</button><button type="button" class="secondary" id="cancel">Cancel</button><button type="submit">Save card</button></div>
+<p id="form-error" role="alert"></p></form></dialog></body></html>
